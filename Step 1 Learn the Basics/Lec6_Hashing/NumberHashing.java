@@ -2,7 +2,7 @@
 
 // Brute Force Approach -> In this approach we have to use different for loop for differnt elements in the array so Time Complexity O(K*N) if length of the query becomes large like !0^5 the time Complexity O(10^10) -. Very Large
 
-class Hashing {
+class NumberHashing {
 	public static void main(String[] args){
 		int arr[] = {1,2,3,4,1,2,3};
 		int number = 2;
@@ -23,7 +23,7 @@ class Hashing {
 // Steps =  Step 1 (Pre- Storing) - Create a array iterate the original array and increate the frequency in the new created array -> Step 2(Fetching)
 
 import java.util.*;
-class Hashing{
+class NumberHashing{
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		
