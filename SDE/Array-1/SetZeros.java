@@ -92,6 +92,7 @@ public class SetZeros {
                 System.out.print(val + " ");
             }
             System.out.println();
+            
         }
     }
 }
