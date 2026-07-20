@@ -13,6 +13,8 @@ public class J19 {
             arr[i] = sc.nextInt();
         }
 
+
+        
         int count = 0;
 
         
