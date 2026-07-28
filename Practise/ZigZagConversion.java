@@ -1,0 +1,42 @@
+public class ZigZagConversion {
+    
+}
+class Solution {
+    public String convert(String s, int numRows) {
+        if(numRows >= s.length() || numRows == 1){
+            return s;
+        }
+
+        ArrayList<StringBuilder> rows = new ArrayList<>();
+        for(int i = 0; i < numRows; i++){
+            rows.add(new StringBuilder());
+        }
+        int currentRow = 0;
+        boolean goingDown = true;
+
+        for(char ch : s.toCharArray()){
+            rows.get(currentRow).append(ch);
+
+            
+            if (currentRow == numRows - 1) {
+                goingDown = false;
+            } else if (currentRow == 0) {
+                goingDown = true;
+            }
+
+            
+            if (goingDown) {
+                currentRow++;
+            } else {
+                currentRow--;
+            }  
+        }
+        StringBuilder ans = new StringBuilder();
+
+        for (StringBuilder row : rows) {
+            ans.append(row);
+        }
+
+        return ans.toString();
+    }   
+}
