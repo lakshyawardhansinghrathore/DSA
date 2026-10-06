@@ -6,7 +6,7 @@ public class BlankSpace{
         int t = sc.nextInt();
         while(t-- > 0){
             int n = sc.nextInt();
-            int ans = Integer.MIN_VALUE;
+            int ans = 0;
             int count = 0;
             while(n-- > 0){
                 int val = sc.nextInt();
